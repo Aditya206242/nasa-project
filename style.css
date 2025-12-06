@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#current-image-container {
+    margin-top: 20px;
+    padding: 20px;
+    background: black;
+    color: white;
+    border-radius: 10px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#search-history li {
+    background: #ddd;
+    margin: 5px;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
